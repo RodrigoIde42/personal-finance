@@ -5,6 +5,7 @@ import { QueryProvider } from "@/providers/query-provider";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 import SheetProvider from "@/providers/sheet-provider";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
 	variable: "--font-geist-sans",
@@ -37,6 +38,7 @@ export default function RootLayout({
 						<Toaster />
 						{children}
 					</QueryProvider>
+					<Analytics />
 				</body>
 			</html>
 		</ClerkProvider>
